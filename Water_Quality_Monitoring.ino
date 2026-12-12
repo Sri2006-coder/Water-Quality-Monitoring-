@@ -88,7 +88,7 @@ void loop() {
   int tds = stableTDS;
 
   // alert condition
-  bool alert = (tds < 50 || tds > 500 || temp < 15 || temp > 35);
+  bool alert = (tds < 50 || tds > 500 || temp < 10 || temp > 25);
 
   // LCD DISPLAY (FIXED)
   lcd.setCursor(0, 0);
